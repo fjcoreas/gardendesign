@@ -112,3 +112,7 @@
   - los columpios no deben quedar en el paso hacia el saloncito;
   - no deben quedar rosales a menos de ~1.5 m del juego, y el seto de limonaria sirve de barrera.
 - **Espacio estimado:** ~4 × 4 m incluyendo los márgenes de seguridad. **Verificar con las medidas reales** del césped.
+
+## Cambios del 2026-12-04 (usuario)
+- Se **quitan los bordes de cemento** entre el césped, los setos y la terraza: la grama llega directo, con orilla natural recortada.
+- Se **retira la zona de juegos** de las imágenes. La nota de diseño de arriba queda como referencia, por si se retoma.

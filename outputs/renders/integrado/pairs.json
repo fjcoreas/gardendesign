@@ -1,17 +1,17 @@
 [
   {
     "before": "02_terraza_desde_asadores_panoramica__original.jpg",
-    "after": "02_terraza_desde_asadores_panoramica__02_integrado_v2.png",
-    "label": "Desde los asadores (foto 02): terraza C + césped A (versión aprobada). La zona de juegos queda detrás de la mesa, en la parte del césped junto al muro de block."
+    "after": "02_final_sin_bordes.jpg",
+    "label": "Desde los asadores (foto 02): terraza C + césped A, sin bordes de cemento."
   },
   {
     "before": "../cesped/06_original.jpg",
-    "after": "../cesped/06_concepto_A_v2__06_A_mas_juegos.png",
-    "label": "Césped (foto 06): concepto A + zona de juegos en la parte que es solo césped."
+    "after": "../cesped/06_final_sin_bordes.jpg",
+    "label": "Césped hacia el muro de block (foto 06): concepto A, sin bordes de cemento."
   },
   {
     "before": "../aguacate/05_rincon_aguacate_panoramica__original.jpg",
-    "after": "../aguacate/05_rincon_aguacate_panoramica__05_aguacate_C_v1.png",
-    "label": "Rincón del aguacate (foto 05): saloncito de orquídeas (C) con la mesa blanca, como se aprobó."
+    "after": "../aguacate/05_final.jpg",
+    "label": "Rincón del aguacate (foto 05): saloncito de orquídeas con la jardinera centrada en el tronco, sin juegos y sin bordes de cemento."
   }
 ]

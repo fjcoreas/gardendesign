@@ -126,3 +126,7 @@ Para **una zona**:
 
     En la foto 06 el corrimiento fue de ~0% y el 86% de la imagen quedó idéntico a lo aprobado.
   - **Limitación:** en la foto 02 el modelo puso el juego en otro lugar y oscureció toda la imagen; la máscara automática no encontró ningún cambio aislado (keep_fraction 1.0), así que se descartó. Revisa siempre `keep_fraction`: con 1.0 no se agregó nada aislado; con menos de ~0.6 se cambió demasiado.
+- 2026-12-04 (ajustes del usuario: sin bordes de cemento, jardinera centrada, sin juegos):
+  - **Limitación de `--mask auto`:** como compara imágenes suavizadas, **no detecta cambios delgados**; por ejemplo, quitar una franja de 15 cm. Las restauraba desde el original. Para ese tipo de ajuste, si el corrimiento es ≤0.5%, entrega el render de Gemini directo (resto visualmente idéntico).
+  - Centrar la jardinera requirió un segundo ajuste dedicado: con tres cambios en un solo prompt, el modelo hizo dos y omitió el tercero. **Regla: un cambio difícil por prompt.**
+  - El usuario eligió para el rincón del aguacate una versión (v3) que yo había descartado porque cambiaba la casita del alero. Se respetó su elección, con nota en la leyenda y en la ficha.

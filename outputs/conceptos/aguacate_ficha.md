@@ -21,3 +21,8 @@
 
 ## Design spec (canonical, English)
 The white wrought-iron garden set (one round table and three chairs) is restored and freshly painted glossy white, with nothing standing on it, and has sage-green seat cushions; it stands on level ground at the lawn-side edge of the corner, at the edge of the tree's shade, not against the trunk. Against the brick wall corner stands a four-tier wooden plant stand in warm honey-toned wood holding flowering orchids and bromeliads in jewel colours of purple, magenta and orange; above it, on the brick wall, three neat horizontal rows of wooden slats hold mounted orchids. Around the base of the avocado tree, about 1.5 m from the trunk, runs a low edging of bricks laid flat; inside it the ground is covered with dark leaf mulch, Boston ferns and calatheas with patterned leaves, and the trunk with its large clump of epiphytes is fully visible and uncluttered. Under the eave of the small building on the right is a tidy potting station: a sturdy wooden potting table with lidded storage bins underneath, garden tools hung neatly on the wall, peace lilies in tall pots, and a sand-coloured canvas curtain gathered to one side. The flagstone path is clean, with filled joints and no weeds. The black plastic sheeting, the buckets, the loose pots on the ground and the pots on the furniture are gone.
+
+## Cambios del 2026-12-04 (usuario)
+- **Jardinera del aguacate más pequeña y centrada en el tronco**, sin sobresalir hacia el camino.
+- **Sin bordes de cemento** entre el césped y el camino de laja.
+- La imagen elegida por el usuario muestra la casita del alero distinta a la real. En la obra, la casita se queda como está.
