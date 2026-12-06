@@ -2,7 +2,7 @@
 
 *Concept study for the food & drinks rooftop seen from above (San Salvador). Prepared 2026-12-05 from 3 overhead photos and web research. All sizes and prices are **estimates**. Nobody has measured the site or seen it from inside.*
 
-Before/after renders: `comparar.html`. Drag the slider on each photo.
+Before/after renders: `comparar_A.html`, `comparar_B.html` and `comparar_C.html`. Drag the slider on each photo. `estilos_lado_a_lado.jpg` shows all the styles on one image.
 
 ---
 
@@ -42,12 +42,22 @@ The concept keeps what is already there (black steel railings, string lights, th
   - the AC unit hidden behind planters.
 - **Zone 3:** a pergola built on the three existing posts, with a lounge set and one private table for 8 under hanging lights. The posts must be checked by an engineer and will probably need reinforcing.
 
-### Two alternative styles (not rendered yet)
-- **B, "Finca / Hacienda":**
-  - whitewashed block wall, terracotta, patterned cement-tile floor (or a stencilled paint version), a long harvest table under vines;
-  - a coffee-farm story is a natural fit for El Salvador;
-  - best for the supper-club and dinner angle.
-- **C, "Selva urbana" (jungle rooftop):** much denser planting, peacock chairs, rattan pendants, one bright pop colour. Best for Instagram and a cocktail-bar crowd.
+### Three looks for the same layout (all rendered)
+Same zones, same furniture positions; only the style changes. See `estilos_lado_a_lado.jpg` for all of them at a glance, and `comparar_A/B/C.html` for the sliders.
+
+| | **A · Tropical Industrial** | **B · Finca Salvadoreña** | **C · Selva Urbana** |
+|---|---|---|---|
+| Feel | Warm, modern, works with the black railings and the rough surroundings | Latin hacienda / coffee farm: terracotta, linen, woven textiles, vines | Jungle rooftop: dense green, rattan, pale stone, coral accents |
+| Floor | Honey wood-look porcelain pavers | Terracotta clay tiles | Pale sand stone-look pavers (the coolest underfoot) |
+| Rain cover shown | Retractable canvas pergola | Vine pergola over canvas | **Clear polycarbonate pergola** (cheapest true rain cover) |
+| Best for | All-round: cocktails + dinners + events | Supper clubs, chef's table, a "Salvadoran story" for tourists | Instagram, cocktail-bar crowd, daytime brunch |
+| Upkeep | Low | Medium (vines, more flowering plants) | Highest (lots of plants: drip irrigation is a must) |
+| Relative cost | $$ | $$ | $$–$$$ (plants and pots add up) |
+| Watch out | — | Bougainvillea has thorns: only on the outer face of railings | The hanging egg chair needs the engineer to OK the posts |
+
+**My recommendation:** A as the base, which is the most flexible and needs the least upkeep. Borrow two things from B for the dinners: the harvest table and the punched-tin lanterns. Borrow one from C: the clear polycarbonate roof, because it is the cheapest cover that really keeps rain off.
+
+The **daylight view** of Concept A is *simulated*: the model relit the night photo. It also shows the fuller version of A, with a polycarbonate roof over the long table plus a canvas roof over the lit terrace, so both zones stay dry. Replace it with a real daytime photo when possible.
 
 ## 3. Rain and heat: the honest version
 - **Shade sails, awnings and umbrellas do not stop a San Salvador storm.** They are sun shade only, and umbrellas must close above about 25 mph of wind.

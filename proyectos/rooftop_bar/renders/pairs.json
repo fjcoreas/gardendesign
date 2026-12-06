@@ -1,8 +1,0 @@
-[
-  {"before": "01_overview__original.jpg", "after": "01_overview__render.png",
-   "label": "Full view: three zones. Big roof becomes a lounge + covered supper-club table; upper deck becomes the pergola 'Mirador'; lit terrace gets a bar ledge and planters. (AC unit screened behind planters; mural pixels restored from the original.)"},
-  {"before": "02_lit_terrace__original.jpg", "after": "02_lit_terrace__render.png",
-   "label": "Lit terrace: wood-look porcelain pavers, sunset bar ledge with stools facing the mural, tropical planters; existing tables kept. (Mural pixels restored from the original.)"},
-  {"before": "03_upper_deck__original.jpg", "after": "03_upper_deck__render.png",
-   "label": "Upper deck 'Mirador': pergola built on the three existing posts, lounge + private table for 8; foreground lounge nest and tropical planter spine on the big roof."}
-]
