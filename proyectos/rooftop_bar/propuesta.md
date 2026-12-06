@@ -2,7 +2,7 @@
 
 *Concept study for the food & drinks rooftop seen from above (San Salvador). Prepared 2026-12-05 from 3 overhead photos and web research. All sizes and prices are **estimates**. Nobody has measured the site or seen it from inside.*
 
-Before/after renders: `comparar_A.html`, `comparar_B.html` and `comparar_C.html`. Drag the slider on each photo. `estilos_lado_a_lado.jpg` shows all the styles on one image.
+Before/after renders: `comparar_A.html` to `comparar_D.html`. Drag the slider on each photo. `estilos_lado_a_lado.jpg` shows all the styles on one image, and `finca_selva_finalistas.jpg` shows B, C and their mix D.
 
 ---
 
@@ -55,7 +55,19 @@ Same zones, same furniture positions; only the style changes. See `estilos_lado_
 | Relative cost | $$ | $$ | $$–$$$ (plants and pots add up) |
 | Watch out | — | Bougainvillea has thorns: only on the outer face of railings | The hanging egg chair needs the engineer to OK the posts |
 
-**My recommendation:** A as the base, which is the most flexible and needs the least upkeep. Borrow two things from B for the dinners: the harvest table and the punched-tin lanterns. Borrow one from C: the clear polycarbonate roof, because it is the cheapest cover that really keeps rain off.
+### Concept D · "Finca en la Selva" (B + C mix, from the user's pick) ⭐ current favourite
+The user liked B and C, so D combines them. Sliders: `comparar_D.html`. Finalists side by side: `finca_selva_finalistas.jpg`.
+
+- **From the finca (B):** terracotta clay tiles, a rustic harvest table with leather-and-wood equipal chairs, hand-woven textile cushions, punched-tin lanterns, a whitewashed planter spine.
+- **From the jungle (C):** dense planting (palms, banana, heliconia, red hibiscus), rattan peacock chairs on jute rugs, rattan pendants, hanging ferns, the hanging egg chair as the photo spot, and the **clear polycarbonate roof** over the long table, the cheapest real rain cover.
+- **Left out:** bougainvillea (thorns). Hibiscus and heliconia give the colour instead.
+- **Story to sell:** "a Salvadoran coffee-farm dinner in the middle of the jungle, on a city rooftop". It suits supper clubs, rum or coffee pairings and tourists, while still looking great on Instagram.
+- **Practical notes:**
+  - banana and heliconia leaves shred in wind, so keep them in the sheltered middle (the planter spine) and use clusia or areca on the windy edges;
+  - lots of plants means drip irrigation on a timer for Nov–Apr;
+  - terracotta tiles must be outdoor-rated and sealed (or terracotta-look porcelain on pedestals), so they don't stain and stay non-slip when wet.
+
+**Earlier recommendation (before the user's pick):** A as the base, which is the most flexible and needs the least upkeep. Borrow two things from B for the dinners: the harvest table and the punched-tin lanterns. Borrow one from C: the clear polycarbonate roof, because it is the cheapest cover that really keeps rain off.
 
 The **daylight view** of Concept A is *simulated*: the model relit the night photo. It also shows the fuller version of A, with a polycarbonate roof over the long table plus a canvas roof over the lit terrace, so both zones stay dry. Replace it with a real daytime photo when possible.
 
